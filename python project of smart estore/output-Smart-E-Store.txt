@@ -1,0 +1,97 @@
+------ Menu --------
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 1
+Enter product ID to add to cart (1-5): 1
+Added to cart: Name: Iphone 16, price=85000, model=!!6 pro 
+
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 2
+Items in cart:
+1) Name: Iphone 16, price=85000, model=!!6 pro 
+
+Enter product number to delete from cart: 1
+Removed from cart: Name: Iphone 16, price=85000, model=!!6 pro 
+
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 3
+Your cart is empty.
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 1
+Enter product ID to add to cart (1-5): 2
+Added to cart: Name: TV 16, price=50000, model=!!6 
+
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 2
+Items in cart:
+1) Name: TV 16, price=50000, model=!!6
+
+Enter product number to delete from cart: 4
+Invalid item number.
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 4
+Items in cart:
+Name: TV 16, price=50000, model=!!6
+
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 5
+Order placed successfully!
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 6
+Your cart is already empty.
+1) Add to cart
+2) Delete product from cart
+3) Save for later
+4) View cart
+5) Place order
+6) Clear cart
+7) Exit
+Enter your choice: 7
+Thank you for visiting! Goodbye!

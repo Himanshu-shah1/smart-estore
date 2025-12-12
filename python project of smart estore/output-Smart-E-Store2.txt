@@ -1,0 +1,144 @@
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+1
+
+---------- Available Products ----------
+1) iPhone 16 - Price: ₹85000 - Model: !!6 pro
+2) TV 16 - Price: ₹50000 - Model: !!6
+3) Headphone 16 - Price: ₹5000 - Model: !!new
+4) Camera 16 - Price: ₹95000 - Model: !!latest
+5) Laptop - Price: ₹75000 - Model: !!pavilion
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+2
+Enter product ID to add to cart: 
+3
+Added Headphone 16 to cart.
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+5
+
+---------- BILL ----------
+Headphone 16 - Price: ₹5000 | GST: ₹900.00 | Final Price: ₹5900.00
+
+Total GST: ₹900.00
+Grand Total: ₹5900.00
+----------------------------
+
+Bill saved as 'output/bill.txt'
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+
+Invalid choice. Please try again.
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+4
+
+---------- Your Cart ----------
+1) Headphone 16 - Price: ₹5000
+Enter the item number to remove: 
+4
+Invalid item number.
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+2
+Enter product ID to add to cart: 
+5
+Added Laptop to cart.
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+5
+
+---------- BILL ----------
+Headphone 16 - Price: ₹5000 | GST: ₹900.00 | Final Price: ₹5900.00
+Laptop - Price: ₹75000 | GST: ₹13500.00 | Final Price: ₹88500.00
+
+Total GST: ₹14400.00
+Grand Total: ₹94400.00
+----------------------------
+
+Bill saved as 'output/bill.txt'
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: 
+4
+
+---------- Your Cart ----------
+1) Headphone 16 - Price: ₹5000
+2) Laptop - Price: ₹75000
+Enter the item number to remove: 
+1
+Removed Headphone 16 from cart.
+
+------ MENU --------
+1) View Products
+2) Add to Cart
+3) View Cart
+4) Remove from Cart
+5) Generate Bill
+6) Clear Cart
+7) Exit
+Enter your choice: ** Process Stopped **
